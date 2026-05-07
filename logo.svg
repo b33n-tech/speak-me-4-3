@@ -1,0 +1,35 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="64" x2="448" y2="448" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#1E40AF"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="120" y1="120" x2="392" y2="392" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+
+    <filter id="shadow" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="20" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect x="32" y="32" width="448" height="448" rx="120" fill="url(#bg)" filter="url(#shadow)"/>
+
+  <!-- Outer Ring -->
+  <circle cx="256" cy="256" r="120" stroke="url(#accent)" stroke-width="28" opacity="0.9"/>
+
+  <!-- Inner Pulse -->
+  <circle cx="256" cy="256" r="52" fill="url(#accent)"/>
+
+  <!-- Lightning / Fast App Symbol -->
+  <path d="M274 142L194 278H246L228 370L318 228H264L274 142Z"
+        fill="white"
+        opacity="0.95"/>
+
+  <!-- Small Signal Dots -->
+  <circle cx="148" cy="256" r="10" fill="#38BDF8" opacity="0.8"/>
+  <circle cx="364" cy="256" r="10" fill="#22D3EE" opacity="0.8"/>
+</svg>
